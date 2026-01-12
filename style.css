@@ -36,6 +36,24 @@ button, input[type="submit"]{
     color: #fff;
     cursor: pointer;
 }
+/* UI polish: smooth interaction feedback */
+button,
+input[type="submit"] {
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover,
+input[type="submit"]:hover {
+  transform: translateY(-2px);
+}
+
+button:focus,
+input[type="submit"]:focus {
+  outline: 2px solid rgba(255, 255, 255, 0.6);
+  outline-offset: 2px;
+}
+
+
 
 .registration-header{
     height: 100vh;
